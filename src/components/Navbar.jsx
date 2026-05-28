@@ -288,6 +288,10 @@ export default function Navbar() {
             ))}
 
             <button
+              onClick={() => {
+                setIsOpen(false);
+                handleWhatsAppRedirect();
+              }}
               style={{
                 width: "100%",
                 marginTop: "12px",
@@ -297,6 +301,7 @@ export default function Navbar() {
                 padding: "16px",
                 borderRadius: "18px",
                 fontWeight: 600,
+                cursor: "pointer",
               }}
             >
               Konsultasi Gratis
